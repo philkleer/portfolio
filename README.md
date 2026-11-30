@@ -503,6 +503,7 @@ This project explores the design of an end-to-end MLOps workflow, covering model
 
 <!-- START:INDEX -->
 ## Case studies
+- 2026-11-30 — [Case Study: Choosing Segment Columns Statistically Instead of by Intuition](notes/case-studies/2026-11-30_case-study-choosing-segment-columns-statistically-instead-of-by-intuition.md)
 - 2026-09-30 — [Case Study: Building a Multi-Pillar Field Telemetry Compliance & Anomaly Scoring System with Snowpark](notes/case-studies/2026-09-30_case_study_field_telemetry_compliance_scoring.md)
 - 2026-07-22 — [Case Study: Bayesian Modelling of Stockouts and Sellout](notes/case-studies/2026-07-22_bayesian_modelling_of_stockouts_and_sellouts.md)
 - 2026-06-25 — [Case Study: From Data Pipelines to Production GIS Products](notes/case-studies/2026-06-25_from_data_pipelines_to_production_gis_products.md)
@@ -518,6 +519,9 @@ This project explores the design of an end-to-end MLOps workflow, covering model
 - 2025-08-14 — [Modularizing a Large Shiny App (R)](notes/case-studies/2025-08-14-modularizing-large-shiny-app.md)
 
 ## TIL: Latest Lessons
+- 2026-11-28 — [TIL: Using Adjusted Eta Squared to Choose a Grouping Column](til/2026/11/2026-11-28-using-adjusted-eta-squared-to-choose-a-grouping-column.md)
+- 2026-11-15 — [TIL: Why Checking the Latest Date Is Not Enough for Incremental ETL](til/2026/11/2026-11-15-incremental-etl.md)
+- 2026-11-05 — [TIL: Switching from Quarto to marimo notebooks](til/2026/11/2026-11-05-switching-from-quarto-to-marimo-notebooks.md)
 - 2026-10-30 — [TIL: Better GPS Coordinates Don't Automatically Mean Better Distance Estimates](til/2026/10/2026-10-30-gps-coordinates.md)
 - 2026-10-15 — [TIL: Why Fixed Thresholds Fail at Detecting Unusually Fast Survey Completion](til/2026/10/2026-10-15-anomaly-fixed-thresholds.md)
 - 2026-09-15 — [TIL: Optimizing Large-Scale Behavioral Metric Pipeline Calculations in Snowflake using Snowpark](til/2026/09/2026-09-15_til_snowpark_metric_pipelines.md)
@@ -535,11 +539,8 @@ This project explores the design of an end-to-end MLOps workflow, covering model
 - 2026-03-04 — [TIL: Using Overture Maps instead of raw OSM for scalable network analysis](til/2026/03/2026-03-04-using-overturemaps.md)
 - 2026-03-01 — [TIL: Translating UI Paradigms (iOS → React)](til/2026/03/2026-03-01-translating-ui-paradigms.md)
 - 2026-02-28 — [TIL Refactoring a 200-Line SQL Query: Less CTEs, Fewer Scans](til/2026/02/2026-02-28-sql-optimization.md)
-- 2026-02-24 — [TIL: Scaling OSM-Based Weak Label Generation for Semantic Segmentation](til/2026/02/2026-02-24_scaling_osm_based_weak_label.md)
-- 2026-02-20 — [TIL: Speeding Up a Plumber API by Switching from JSON to Parquet](til/2026/02/2026-02-20_speeding_up_api.md)
-- 2026-02-05 — [TIL: Where to Run Data Operations (PostgreSQL vs R engines like DuckDB/Polars)](til/2026/02/2026-02-05_operations_where_to_do.md)
 
-_Last updated: 2026-11-30 20:14 UTC_
+_Last updated: 2026-11-30 21:37 UTC_
 <!-- END:INDEX -->
 
 ## About me
