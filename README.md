@@ -540,7 +540,7 @@ This project explores the design of an end-to-end MLOps workflow, covering model
 - 2026-03-01 — [TIL: Translating UI Paradigms (iOS → React)](til/2026/03/2026-03-01-translating-ui-paradigms.md)
 - 2026-02-28 — [TIL Refactoring a 200-Line SQL Query: Less CTEs, Fewer Scans](til/2026/02/2026-02-28-sql-optimization.md)
 
-_Last updated: 2026-12-02 04:28 UTC_
+_Last updated: 2026-12-03 09:02 UTC_
 <!-- END:INDEX -->
 
 ## About me
